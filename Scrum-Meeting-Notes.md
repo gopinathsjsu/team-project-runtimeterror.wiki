@@ -1,17 +1,17 @@
-## Date : []
+### Date : 2/22
 
-#### What did we do last week ?
-
-- 
-
-### What will we do this week?
+What did we do last week ?
 
 - 
 
-# Potential blockers?
+What will we do this week?
 
 - 
 
-# Action items
+Potential blockers?
+
+- 
+
+Action items
 
 - [ ]  
